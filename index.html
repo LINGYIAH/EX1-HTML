@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shinchan Homepage</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 900px;
+            margin: 20px auto;
+        }
+
+        img {
+            width: 150px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        video {
+            display: block;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        Shinchan: Shiro and the Coal Town Game
+        &nbsp;&nbsp; Characters &nbsp;&nbsp; Who's your favorite?
+    </h1>
+
+    <h2>Shinchan: Shiro and the Coal Town</h2>
+    <p>(Available on: Nintendo Switch and Windows PC)</p>
+
+    <h2>The Characters</h2>
+
+    <div>
+        <img src="assets/character-shinchan.png">
+        <b>Shinnosuke Nohara (Shinchan)</b><br>
+        The mischievous 5-year-old protagonist known for his
+        hilarious antics and love of choco chips.
+    </div>
+
+    <br>
+
+    <div>
+        <img src="assets/character-misae.webp">
+        <b>Misae Nohara (Mom)</b><br>
+        Shinchan’s short-tempered but loving mother, always
+        trying to keep him in line.
+    </div>
+
+    <br>
+
+    <div>
+        <img src="assets/character-hiroshi.webp">
+        <b>Hiroshi Nohara (Dad)</b><br>
+        The laid-back father who works at a company
+        and enjoys his evening beer.
+    </div>
+
+    <br>
+
+    <div>
+        <img src="assets/character-himawari.png">
+        <b>Himawari (Sister)</b><br>
+        The youngest of the Noharas. Loves shiny objects and brand-name goods.
+    </div>
+
+    <br>
+
+    <div>
+        <img src="assets/character-shiro.png">
+        <b>Yukino Nohara (Shiro)</b><br>
+        The family dog — small, fluffy, and sometimes the
+        most sensible member of the household.
+    </div>
+
+    <br>
+
+    <div>
+        <img src="assets/character-toru-kazama.webp">
+        <b>Toru Kazama</b><br>
+        The smart and responsible friend of Shinchan,
+        often the voice of reason in the group.
+    </div>
+
+    <br>
+
+    <video controls width="400">
+        <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2>Who's your favorite?</h2>
+
+    <form onsubmit="alert('Demo submission. No data sent.'); return false;">
+
+        <p><b>Who's your favorite character?</b></p>
+
+        <input type="radio" name="fav" checked> Shinchan
+        <input type="radio" name="fav"> Misae
+        <input type="radio" name="fav"> Hiroshi
+        <input type="radio" name="fav"> Himawari
+        <input type="radio" name="fav"> Shiro
+        <input type="radio" name="fav"> Toru Kazama
+
+        <br><br>
+
+        <p><b>Character not in the list? Write their name below:</b></p>
+
+        Your other favourite character:
+        <input type="text" placeholder="Enter character name">
+
+        <br><br>
+
+        Why do you like this character?<br>
+        <textarea rows="3" style="width:100%;" placeholder="State your reasons in a couple of lines..."></textarea>
+
+        <br><br>
+
+        <h3>Tell us a bit more about yourself</h3>
+
+        <table>
+            <tr>
+                <td>Your Name:</td>
+                <td><input type="text" placeholder="Enter your name"></td>
+            </tr>
+
+            <tr>
+                <td>Your Gender:</td>
+                <td>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female
+                </td>
+            </tr>
+
+            <tr>
+                <td>Your Date of Birth:</td>
+                <td><input type="date"></td>
+            </tr>
+
+            <tr>
+                <td>Your Email:</td>
+                <td><input type="email" placeholder="Enter your email"></td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <br>
+                    <button type="submit">Submit</button>
+                </td>
+            </tr>
+        </table>
+
+    </form>
+
+    <p>© 2025 Programming4</p>
+    <p>
+        Get in touch with us:
+        <a href="mailto:shinchan-lovers@justlearninghtml.com">
+            shinchan-lovers@justlearninghtml.com
+        </a>
+    </p>
+
+</div>
+
+</body>
+</html>
